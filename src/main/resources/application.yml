@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: ai-integration-demo
+
+  profiles:
+    active: local
+  
+  jackson:
+    serialization:
+      indent-output: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.microservices.ai: DEBUG
+    dev.langchain4j: DEBUG

@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: ai-integration-demo-test
+
+  profiles:
+    active: local
+
+logging:
+  level:
+    root: INFO
+    com.microservices.ai: DEBUG
+    dev.langchain4j: INFO

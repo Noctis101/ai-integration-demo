@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: ai-integration-demo-prod
+
+openai:
+  api:
+    key: ${OPENAI_API_KEY}
+  chat-model: gpt-4o-mini
+  embedding-model: text-embedding-3-small
+
+logging:
+  level:
+    root: WARN
+    com.microservices.ai: INFO
+    dev.langchain4j: WARN
+
+server:
+  error:
+    include-message: never
+    include-stacktrace: never
